@@ -1,1 +1,5 @@
-# putong-bubble-village
+# 噗通泡泡村｜水球大作戰
+
+原創爆爆王玩法多人連線遊戲。開啟 GitHub Pages 後點連結即可遊玩，輸入五碼房間碼與朋友連線。
+
+註：assets 內 .b64 為模型/貼圖的 base64 文字版，由 sw.js 在瀏覽器端解碼還原。
